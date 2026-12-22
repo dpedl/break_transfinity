@@ -23,7 +23,10 @@ absurd.toString();                               // "(e^(eee1))1"
 | break_infinity.js | ~1.8e308 (IEEE-754 double limit) |
 | break_eternity.js | ~10^^1.8e308 |
 | **break_transfinity** | **~10^^(10^^(10^^(10^^(10^^(10^^1.8e308)))))** at the default `MAX_DEPTH = 6` |
-| OmegaNum.js |  \(10\{1000\}9\text{e}15\) |
+| OmegaNum.js |  $$
+10 \uparrow^{1000} (9 \times 10^{15}) \approx f_\omega(1001)
+$$
+ |
 
 The smallest positive value is the smallest subnormal double (`5e-324`);
 anything smaller underflows to zero (the same floor break_infinity has).
